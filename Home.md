@@ -2,13 +2,6 @@
 
 Welcome to the Orac wiki! The point of this wiki is to provide centralized documentation for the Orac project. Orac is a virtual modular system based on Pure Data, utilising externals (KontrolRack/KontrolModule) from my MEC projects. Its is designed to be easy to use on lightweight computing platforms, and provides features such as Presets and Midi Learn. As well as being flexible for users, it is designed to be easy for 'Module Patchers' to create new modules, and thus extend the ecosystem.
 
-# Videos
-A couple of views have been made, which help show Orac , and how to use it.
-* https://youtu.be/-m8p9E-WGWE
-* https://youtu.be/raTvethmcqc
-* https://youtu.be/ilHzy4mNu3w
-* https://youtu.be/Z1fYYE622Iw
-
 # Platforms
 The Orac code is cross-platform and runs on the Organelle, Raspberry PI, and Bela. For development purposes Orac will also run on MacOS. This wiki will focus primarily on documenting how to use Orac on the [Organelle from Critter & Guitari](https://www.critterandguitari.com/organelle).
 
