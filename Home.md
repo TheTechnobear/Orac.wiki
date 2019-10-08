@@ -11,7 +11,7 @@ This projects contains the Pure Data aspects of Orac, as mentioned above it util
 For each platform there is a 'create' package script. In scripts to create for Organelle, you would you use ./scripts/create_organelle.sh this will create a 'package' in ./pkg, e.g. ./pkg/organelle depending on platform the result of this will vary e.g. might be a zop, a debian package ,or pacman note: I only support building on the target platform
 
 # Release
-I release 'builds' of Orac on [PatchStorage.com](https://patchstorage.com/orac/)
+Orac is currently in version 2.0. Current and new releases or 'builds' of Orac are available and will be released on [PatchStorage.com](https://patchstorage.com/orac/).
 
 # Contribution
 This is an open source project, and Im happy if others would like to collaborate/extend etc. Generally Id recommend contacting me first, so we can co-ordinate efforts, but Im also willing to review Pull Requests.
