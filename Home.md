@@ -10,7 +10,7 @@ A couple of views have been made, which help show Orac , and how to use it.
 * https://youtu.be/Z1fYYE622Iw
 
 # Platforms
-The Orac code is cross-platform and runs on the Organelle, Raspberry PI, and Bela. For development purposes Orac will also run on MacOS.
+The Orac code is cross-platform and runs on the Organelle, Raspberry PI, and Bela. For development purposes Orac will also run on MacOS. This wiki will focus primarily on documenting how to use Orac on the [Organelle from Critter & Guitari](https://www.critterandguitari.com/organelle).
 
 # Building
 This projects contains the Pure Data aspects of Orac, as mentioned above it utilises MEC. MEC can be found/built here https://github.com/TheTechnobear/MEC MI externals (used in some modules) can be found here https://github.com/TheTechnobear/Mi4Pd
