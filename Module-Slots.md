@@ -4,7 +4,7 @@ There are 10 module slots available in Orac labelled A1, A2, A3, B1, B2, B3, B4,
 
 # Note Thru
 
-Each module slot has a Note Thru property. Note Thru is necessary when the note messages need to be passed along the chain to subsequent modules. For example:
+Each module slot has a Note Thru property. Note Thru is necessary when MIDI note messages need to be passed along the chain to subsequent modules. For example:
 
 A1 seq2 -> A2 brds mono -> A3 basic mono -> (chain midi output enabled)
 
