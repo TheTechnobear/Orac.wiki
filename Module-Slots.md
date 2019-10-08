@@ -1,12 +1,15 @@
 # Module Slots
 
-Each module slot has a Note-Thru property. Note-Thru is necessary when the note messages need to be passed along the chain to subsequent modules. For example:
+There are 10 module slots available in Orac labelled A1, A2, A3, B1, B2, B3, B4, C1, C2, and C3. 
+
+# Note Thru
+
+Each module slot has a Note Thru property. Note Thru is necessary when the note messages need to be passed along the chain to subsequent modules. For example:
 
 A1 seq2 -> A2 brds mono -> A3 basic mono -> (chain midi output enabled)
 
-Without Note-Thru, just A2 plays (brds mono), not A3, and no midi is sent out.
+Without Note Thru, just A2 plays (brds mono), not A3, and no midi is sent out.
 
-If Note-Thru is 'on', on A2 only, we A2 and A3 respond to the sequencer producing a unison effect, but no MIDI is sent out. If Note-Thru is 'on', on A2 and A3, then A2 and A3 play (unison effect) and also MIDI is sent out as well.
+If Note Thru is 'on', on A2 only, we A2 and A3 respond to the sequencer producing a unison effect, but no MIDI is sent out. If Note Thru is 'on', on A2 and A3, then A2 and A3 play (unison effect) and also MIDI is sent out as well.
 
-Note-Thru is off by default because it can create unusual side effects. Imagine seq2 -> brds mono -> clds
-the thing here is clds will respond to note messages by changing its pitch. This may be unexpected by many users, but might also be a desirable outcome.  
+Note Thru is off by default because it can create unusual side effects. Imagine seq2 -> brds mono -> clds. The clds module will respond to note messages by changing its pitch. This may be unexpected by many users, but might also be a desirable outcome.  
