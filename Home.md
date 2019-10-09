@@ -5,20 +5,8 @@ Welcome to the Orac wiki! The point of this wiki is to provide centralized docum
 # Platforms
 The Orac code is cross-platform and runs on the Organelle, Raspberry PI, and Bela. For development purposes Orac will also run on MacOS. This wiki will focus primarily on documenting how to use Orac on the [Organelle from Critter & Guitari](https://www.critterandguitari.com/organelle).
 
-# Building
-This projects contains the Pure Data aspects of Orac, as mentioned above it utilises MEC. MEC can be found/built here https://github.com/TheTechnobear/MEC MI externals (used in some modules) can be found here https://github.com/TheTechnobear/Mi4Pd
-
-For each platform there is a 'create' package script. In scripts to create for Organelle, you would you use ./scripts/create_organelle.sh this will create a 'package' in ./pkg, e.g. ./pkg/organelle depending on platform the result of this will vary e.g. might be a zop, a debian package ,or pacman note: I only support building on the target platform
-
 # Release
 Orac is currently in version 2.0. Current and new releases or 'builds' of Orac are available and will be released on [PatchStorage.com](https://patchstorage.com/orac/).
 
 # Credits:
-I'd like to extend thank all open source developers who make these kinds of projects possible and a special thank you to:
-
-[Critter and Guitari](https://www.critterandguitari.com/) for open sourcing their wonderful patches which I have 'modularised', Mutable Instruments who's code I have used to create some of PD externals for use in Modules in Orac. Ben Norland for contributing artwork for logos, splash screens. Thank you also to all Orac users who have provided valuable feedback and suggestions, which has helped me push Orac forward.
-
-# Project Structure
-Core - files which do not differ from platform to platform Organelle - Organelle specific files, including build libs/externals Bela - Bela specific files, including build libs/externals PI - PI specific files, including build libs/externals Nebulae Salt patchbox OscClients - various clients for use with MEC oscdisplay
-
-scripts/create_* - script which creates a package in the pkg directory, from combining above folders
+I'd like to extend thank all open source developers who make these kinds of projects possible and a special thank you to [Critter and Guitari](https://www.critterandguitari.com/) for open sourcing their wonderful patches which I have 'modularised', Mutable Instruments who's code I have used to create some of PD externals for use in Modules in Orac. Ben Norland for contributing artwork for logos, splash screens. Thank you also to all Orac users who have provided valuable feedback and suggestions, which has helped me push Orac forward.
