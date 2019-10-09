@@ -1,10 +1,12 @@
-# Module Slots
+# Chain Slots
 
-There are 10 module slots available in Orac labelled A1, A2, A3, B1, B2, B3, B4, C1, C2, and C3. 
+![](https://aws1.discourse-cdn.com/standard17/uploads/critterandguitari/optimized/2X/a/ab62badc138168d600eff58c2d9e30804ed677ef_2_690x210.jpeg)
+
+There are 10 chain slots available in Orac labelled A1, A2, A3, B1, B2, B3, B4, C1, C2, and C3. 
 
 # Note Thru
 
-Each module slot has a Note Thru property. Note Thru is necessary when MIDI note messages need to be passed along the chain to subsequent modules. For example:
+Each chain slot has a Note Thru property. Note Thru is necessary when MIDI note messages need to be passed along the chain to subsequent modules. For example:
 
 A1 seq2 -> A2 brds mono -> A3 basic mono -> (chain midi output enabled)
 
