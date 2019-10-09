@@ -8,4 +8,4 @@ There are two 'router' modules that determine how the module slots are organized
 
 # The Serial Router
 
-https://audiocookbook.org/wp-content/uploads/2019/10/serial_router.png
+![](https://audiocookbook.org/wp-content/uploads/2019/10/serial_router.png)
