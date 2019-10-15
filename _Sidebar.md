@@ -1,2 +1,12 @@
 # Orac Wiki Menu
-* [Home][home]
+* [Home][Home]
+* [Chain Slots][Chain-Slots]
+* [Developer FAQ][Developer-FAQ]
+* [Effect Modules][Effect-Modules]
+* [Getting Started][Getting-Started]
+* [Pre and Post Slots][Pre-and-Post-Slots]
+* [Router Modules][Router-Modules]
+* [Sequencer Modules][Sequencer-Modules]
+* [Synth Modules][Synth-Modules]
+* [System Slots][System-Slots]
+* [User FAQ][User-FAQ]
