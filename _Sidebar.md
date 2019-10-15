@@ -1,2 +1,2 @@
-Orac Wiki Menu
-* [Home][home]
+# Orac Wiki Menu
+[Home][home]
