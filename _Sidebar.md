@@ -1,18 +1,11 @@
 # Orac Wiki Menu
-#### [Home](https://github.com/TheTechnobear/Orac/wiki/Home)
-#### [Getting Started](https://github.com/TheTechnobear/Orac/wiki/Getting-Started)
+#### [Home](https://github.com/TheTechnobear/Orac/wiki/Home) #### [Getting Started](https://github.com/TheTechnobear/Orac/wiki/Getting-Started)
 
 # Slot Types
-#### [Chain Slots](https://github.com/TheTechnobear/Orac/wiki/Chain-Slots)
-#### [Pre and Post Slots](https://github.com/TheTechnobear/Orac/wiki/Pre-and-Post-Slots)
-#### [System Slots](https://github.com/TheTechnobear/Orac/wiki/System-Slots)
+#### [Chain Slots](https://github.com/TheTechnobear/Orac/wiki/Chain-Slots) #### [Pre and Post Slots](https://github.com/TheTechnobear/Orac/wiki/Pre-and-Post-Slots) #### [System Slots](https://github.com/TheTechnobear/Orac/wiki/System-Slots)
 
 # Modules Types
-#### [Router Modules](https://github.com/TheTechnobear/Orac/wiki/Router-Modules)
-#### [Effect Modules](https://github.com/TheTechnobear/Orac/wiki/Effect-Modules)
-#### [Sequencer Modules](https://github.com/TheTechnobear/Orac/wiki/Sequencer-Modules)
-#### [Synth Modules](https://github.com/TheTechnobear/Orac/wiki/Synth-Modules)
+#### [Router Modules](https://github.com/TheTechnobear/Orac/wiki/Router-Modules) #### [Effect Modules](https://github.com/TheTechnobear/Orac/wiki/Effect-Modules) #### [Sequencer Modules](https://github.com/TheTechnobear/Orac/wiki/Sequencer-Modules) #### [Synth Modules](https://github.com/TheTechnobear/Orac/wiki/Synth-Modules)
 
 # FAQs
-#### [User FAQ](https://github.com/TheTechnobear/Orac/wiki/User-FAQ)
-#### [Developer FAQ](https://github.com/TheTechnobear/Orac/wiki/Developer-FAQ)
+#### [User FAQ](https://github.com/TheTechnobear/Orac/wiki/User-FAQ) #### [Developer FAQ](https://github.com/TheTechnobear/Orac/wiki/Developer-FAQ)
