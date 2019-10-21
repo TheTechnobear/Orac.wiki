@@ -1,5 +1,5 @@
 ## Orac Wiki Menu
-* [Home](https://github.com/TheTechnobear/Orac/wiki/Home)
+* [Overview](https://github.com/TheTechnobear/Orac/wiki/Overview)
 * [Getting Started](https://github.com/TheTechnobear/Orac/wiki/Getting-Started)
 
 ## Slot Types
