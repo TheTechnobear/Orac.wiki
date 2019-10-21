@@ -12,6 +12,8 @@
 * [Effect Modules](https://github.com/TheTechnobear/Orac/wiki/Effect-Modules)
 * [Sequencer Modules](https://github.com/TheTechnobear/Orac/wiki/Sequencer-Modules)
 * [Synth Modules](https://github.com/TheTechnobear/Orac/wiki/Synth-Modules)
+* [Modulation Modules](https://github.com/TheTechnobear/Orac/wiki/Modulation-Modules)
+* [Utility Modules](https://github.com/TheTechnobear/Orac/wiki/Utility-Modules)
 
 ## FAQs
 * [User FAQ](https://github.com/TheTechnobear/Orac/wiki/User-FAQ)
