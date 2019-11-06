@@ -1,5 +1,3 @@
-# Effect Modules
-
 ## Factory modules
 
 * bitcrusher - Bit crusher 
