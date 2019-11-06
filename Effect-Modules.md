@@ -1,4 +1,4 @@
-## Factory modules
+## Factory modules - Effects
 
 * bitcrusher - Bit crusher 
 * chorus - Chorus
@@ -9,7 +9,9 @@
 * flanger - Flanger
 * freezer - Granular freezer
 * mooglfo - Modulated Filter
-* panner - Modulated Pan effect
+* overloop - Overloop recorder/dubbing
+* pan - Pan audio
+* panlfo - Modulated Pan effect
 * phaser - Phaser
 * pitchshift - Pitch Shifter
 * r_chorus - Chorus from Mutable Instruments Rings
