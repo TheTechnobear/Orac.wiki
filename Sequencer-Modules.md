@@ -1,5 +1,3 @@
-# Sequencer Modules
-
 ## Factory modules
 * euclid - Euclidean Sequencer
 * genny - Generative sequencer
