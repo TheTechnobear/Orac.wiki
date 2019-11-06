@@ -1,8 +1,11 @@
-# Chain Slots
 
+There are 10 chain slots available in Orac labelled A1, A2, A3, B1, B2, B3, B4, C1, C2, and C3. The Chain Slots are where you can load modules as you design your own Orac presets. They differ from the System Slots that only contain the Router and Clock utility modules, and the Pre/Post slots that typically will be an effect applied either to everything after or before the Chain Slots. 
+
+On the Organelle we can see how they are laid out over the keyboard.
+(To access a Chain Slot in Orac on the Organelle hold down on the encoder while pressing the corresponding key shown in the image above.)
 ![](https://aws1.discourse-cdn.com/standard17/uploads/critterandguitari/optimized/2X/a/ab62badc138168d600eff58c2d9e30804ed677ef_2_690x210.jpeg)
 
-There are 10 chain slots available in Orac labelled A1, A2, A3, B1, B2, B3, B4, C1, C2, and C3. The Chain Slots are where you can load modules as you design your own Orac presets. They differ from the System Slots that only contain the Router and Clock utility modules, and the Pre/Post slots that typically will be an effect applied either to everything after or before the Chain Slots. To access a Chain Slot in Orac on the Organelle hold down on the encoder while pressing the corresponding key shown in the image above.   
+
 
 # Note Thru
 
