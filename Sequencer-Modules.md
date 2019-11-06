@@ -1,4 +1,4 @@
-## Factory modules
+## Factory modules - Sequence
 * euclid - Euclidean Sequencer
 * genny - Generative sequencer
 * grds - port of Mutable Instruments Grids
