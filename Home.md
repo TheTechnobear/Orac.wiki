@@ -5,7 +5,8 @@
 Welcome to the Orac wiki! The point of this wiki is to provide centralized documentation for the Orac project. Orac is a virtual modular system based on Pure Data designed by Mark Harris aka TheTechnobear. It is designed to be easy to use on lightweight computing platforms, and provides features such as Presets and Midi Learn. As well as being flexible for users, it is designed to be easy for 'Module Patchers' to create new modules, and thus extend the ecosystem.
 
 ## Platforms
-The Orac code is cross-platform and runs on the [Organelle](https://www.critterandguitari.com/organelle), Raspberry PI, and Bela. For development purposes Orac will also run on MacOS.
+The Orac code is cross-platform and runs on the [Organelle](https://www.critterandguitari.com/organelle), Raspberry PI, [Bela](https://bela.io) and [Qubit Nebulae](https://www.qubitelectronix.com/shop/nebulae). 
+For development purposes (only) Orac will also run on MacOS.
 
 ## Release
 Orac is currently in version 2.0. Current and new releases or 'builds' of Orac are available and will be released on [PatchStorage.com](https://patchstorage.com/platform/orac).
