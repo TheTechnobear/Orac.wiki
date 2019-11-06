@@ -15,6 +15,8 @@ for more details on how to use Orac 2.0, again there are videos on [my youtube c
 
 
 ## Important note
-most of the videos you will see have been made showing the Organelle, this is because this is where Orac was first released. However, all of the information contained in the videos are relevant to ALL platforms.
+most of the videos you will see have been made showing the Organelle, this is because this is where Orac was first released, and also being 'self contained' it is much easier for viewers to follow the discussion.
+
+However, all of the information contained in the videos are relevant to ALL platforms.
 In particular, they explain the concepts like Routers, Chains, Slots, Parameters (and Pages), that you will need to have a basic understanding of.
 Whilst I have made some videos of Orac running on other platforms, its unlikely I will release in-depth videos for every platform - it would be **very** time consuming, and I would be repeating 90% of the information in each video.
