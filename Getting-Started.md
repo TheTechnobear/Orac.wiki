@@ -14,7 +14,7 @@ on chain 2 there is a euclidean sequencer (module b1)  running the drums (module
 for more details on how to use Orac 2.0, again there are videos on [my youtube channel](http://youtube.com/c/thetechnobear) , but also [Loopop](https://youtu.be/fF9Ts7mKuBM)  and [C&G](https://youtu.be/qvrUnorkPRc)  have made excellent introductions.
 
 
-**important note** 
+## Important note
 most of the videos you will see have been made showing the Organelle, this is because this is where Orac was first released. However, all of the information contained in the videos are relevant to ALL platforms.
 In particular, they explain the concepts like Routers, Chains, Slots, Parameters (and Pages), that you will need to have a basic understanding of.
 Whilst I have made some videos of Orac running on other platforms, its unlikely I will release in-depth videos for every platform - it would be **very** time consuming, and I would be repeating 90% of the information in each video.
