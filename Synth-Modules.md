@@ -1,6 +1,4 @@
-# Synth Modules
-
-## Factory Modules
+## Factory Modules - Synth
 
 * analogmono - Analog mono synth
 * analogstyle - Analog poly synth 
