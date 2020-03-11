@@ -4,7 +4,7 @@ there are videos on [my youtube channel](http://youtube.com/c/thetechnobear) for
 in particular for RaspberryPi, Bela and Nebulae take care to also install the 'remote clients' so you can edit the orac setup.
 
 ## running
-Once you start Orac 2.0, you will hears some drums playing..  this tells you Orac is working :) 
+Once you start Orac 2.0, you will hear some drums playing..  this tells you Orac is working :) 
 
 what you are hearing is the default preset (demo-1), 
 on chain 1 there is a synth (module a1) , which will respond to the notes coming from midi channel 1 (or the organelle keyboard) 
