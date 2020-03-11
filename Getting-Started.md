@@ -6,7 +6,7 @@ in particular for RaspberryPi, Bela and Nebulae take care to also install the 'r
 ## running
 Once you start Orac 2.0, you will hear some drums playing..  this tells you Orac is working :) 
 
-what you are hearing is the default preset (demo-1), 
+What you are hearing is the default preset (demo-1), 
 on chain 1 there is a synth (module a1) , which will respond to the notes coming from midi channel 1 (or the organelle keyboard) 
 on chain 2 there is a euclidean sequencer (module b1)  running the drums (module B2)
 
