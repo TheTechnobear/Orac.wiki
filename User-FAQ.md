@@ -4,6 +4,10 @@ Once you've set a midi/modulation module to control a parameter, the only way to
 
 Note: as the control values of the modulation module often vary over time (e.g. an lfo), lower the offset and maximize the amplitude to be sure to hit the 0 value at some point.
 
+### How do I configure the Aux Button in non-organelle systems ?
+
+Aux button is configured by default in midi CC 69 in channel 16. It is possible to change de default CC number by modifying the parameter in the router module.
+
 ## Resources 
 
 * TheTechnobear's videos <https://www.youtube.com/playlist?list=PL-kso3G9NXug7Ed4ah4tFTr-Lnyi42zjf>
